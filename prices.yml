@@ -1,0 +1,31 @@
+name: Update stock prices
+# Free: runs on GitHub's servers, no API keys. Prices are delayed public data.
+on:
+  schedule:
+    - cron: "41 1,4,8 * * 1-5"   # Bursa: about 9:41am, 12:41pm, 4:41pm Malaysia time
+    - cron: "17 21 * * 1-5"      # US: after the New York close
+  workflow_dispatch: {}          # "Run workflow" button for an update on demand
+permissions:
+  contents: write
+concurrency:
+  group: prices
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch prices
+        run: python scripts/fetch_prices.py
+      - name: Save changes
+        run: |
+          git config user.name "kocek-prices"
+          git config user.email "kocek-prices@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "No price changes"; exit 0; fi
+          git commit -m "Update stock prices"
+          git push

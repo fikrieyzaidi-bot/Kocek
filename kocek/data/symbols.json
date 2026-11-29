@@ -1,0 +1,132 @@
+{
+ "_help": "Stocks the free price updater fetches. Add a line to track more. US = ticker, MY = Bursa stock code. INDICES = [key, Yahoo symbol, name].",
+ "US": [
+  [
+   "AAPL",
+   "Apple"
+  ],
+  [
+   "MSFT",
+   "Microsoft"
+  ],
+  [
+   "NVDA",
+   "NVIDIA"
+  ],
+  [
+   "GOOGL",
+   "Alphabet"
+  ],
+  [
+   "AMZN",
+   "Amazon"
+  ],
+  [
+   "META",
+   "Meta Platforms"
+  ],
+  [
+   "AVGO",
+   "Broadcom"
+  ],
+  [
+   "JPM",
+   "JPMorgan Chase"
+  ],
+  [
+   "V",
+   "Visa"
+  ],
+  [
+   "COST",
+   "Costco"
+  ],
+  [
+   "KO",
+   "Coca-Cola"
+  ],
+  [
+   "JNJ",
+   "Johnson & Johnson"
+  ],
+  [
+   "PG",
+   "Procter & Gamble"
+  ],
+  [
+   "XOM",
+   "Exxon Mobil"
+  ],
+  [
+   "TSM",
+   "Taiwan Semiconductor"
+  ]
+ ],
+ "MY": [
+  [
+   "1155",
+   "Maybank"
+  ],
+  [
+   "1295",
+   "Public Bank"
+  ],
+  [
+   "1023",
+   "CIMB Group"
+  ],
+  [
+   "5347",
+   "Tenaga Nasional"
+  ],
+  [
+   "5225",
+   "IHH Healthcare"
+  ],
+  [
+   "8869",
+   "Press Metal"
+  ],
+  [
+   "6012",
+   "Maxis"
+  ],
+  [
+   "5211",
+   "Sunway"
+  ],
+  [
+   "5398",
+   "Gamuda"
+  ],
+  [
+   "6742",
+   "YTL Power"
+  ],
+  [
+   "0166",
+   "Inari Amertron"
+  ],
+  [
+   "5819",
+   "Hong Leong Bank"
+  ]
+ ],
+ "INDICES": [
+  [
+   "KLCI",
+   "^KLSE",
+   "FBM KLCI"
+  ],
+  [
+   "SPX",
+   "^GSPC",
+   "S&P 500"
+  ],
+  [
+   "NDX",
+   "^IXIC",
+   "Nasdaq"
+  ]
+ ]
+}
